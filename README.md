@@ -1,8 +1,13 @@
-# SolNeo Corp. — Página de presentación
+# SolNeo Corp.
 
-Sitio estático de una sola página (`index.html`), sin dependencias ni compilación.
+Página de presentación de SolNeo Corp., publicada con GitHub Pages.
 
-## Publicar en GitHub Pages
-1. Subí `index.html`, `logo-solneo-light.png`, `favicon.png`, `.nojekyll` y este README a la raíz de un repositorio.
-2. En el repositorio: **Settings > Pages > Build and deployment**, elegí **Deploy from a branch**, rama `main`, carpeta `/ (root)`.
-3. En un par de minutos el sitio queda en `https://<usuario>.github.io/<repositorio>/`.
+Diseño basado en el sistema de diseño SolNeo (índigo, letra Inter, modo claro y oscuro).
+
+Archivos:
+- `index.html`: la página completa.
+- `logo-solneo.png` y `logo-solneo-light.png`: logo para modo claro y oscuro.
+- `sysstock-logo.png`: logo de SysStock.
+- `favicon.png`: ícono de la pestaña.
+- `fonts/`: letra Inter.
+- `.nojekyll`: para que GitHub Pages sirva los archivos tal cual.
