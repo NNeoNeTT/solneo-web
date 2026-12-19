@@ -153,7 +153,7 @@ button{font:inherit;cursor:pointer}
 .tags span{font-size:12px;line-height:16px;padding:6px 10px;border-radius:var(--radius-pill);background:var(--accent-soft);color:var(--text-strong);font-weight:500}
 .logo-ink{fill:var(--text-black)}.logo-brand{fill:var(--accent)}
 :root[data-theme="dark"] text.logo-brand{fill:#818cf8}
-#neopdf,#moneysys{scroll-margin-top:96px}
+#sysstock,#neopdf,#moneysys{scroll-margin-top:96px}
 .sys-dl{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
 .btn-accent{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
 .btn-accent:hover{background:var(--accent-hover);border-color:var(--accent-hover);color:var(--on-accent)}
@@ -171,10 +171,12 @@ button{font:inherit;cursor:pointer}
 <h2 class="sec-h">Soluciones ya en funcionamiento</h2>
 <p class="sec-lead">Sistemas que desarrollamos y que hoy se usan en el trabajo diario de empresas reales.</p>
 <div class="sys">
-<article class="sys-card">
+<article class="sys-card" id="sysstock">
 <div class="sys-head"><img src="sysstock-logo.png" alt="Logo de SysStock" width="48" height="48" style="width:48px;height:48px;display:block"><h3 class="sys-name">SysStock</h3></div>
 <p>Control de stock por depósito, entregas de uniformes y materiales al personal con pago en cuotas, proveedores y notas de pedido, todo con usuarios y permisos por rol.</p>
 <div class="tags"><span>Varios depósitos</span><span>Entregas y cuotas</span><span>Etiquetas en PDF</span><span>Respaldos automáticos</span></div>
+<div class="sys-dl"><a class="btn btn-accent" href="https://github.com/NNeoNeTT/solneo-descargas/releases/download/sysstock-demo-latest/SysStock-Demo-Portable.exe"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>Descargar demo para Windows</a></div>
+<p class="sys-more">Demo portable con datos de ejemplo: no se instala y se reinicia al cerrar · <a href="https://github.com/NNeoNeTT/solneo-descargas/blob/main/sysstock-demo/README.md">cómo usarla</a></p>
 </article>
 <article class="sys-card" id="neopdf">
 <div class="sys-head"><svg width="124" height="38" viewBox="0 0 98 30" role="img" aria-label="NeoPDF"><rect x="1" y="2" width="21" height="26" rx="4" class="logo-brand"/><path d="M15 2h3a4 4 0 0 1 4 4v3h-5a2 2 0 0 1-2-2z" fill="#a5b4fc"/><path d="M6.5 16.5l3.5 3.5 6.5-7.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><text x="27" y="21.5" font-family="Arial, Helvetica, sans-serif" font-size="17" class="logo-ink">neo</text><text x="58" y="21.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" class="logo-brand">PDF</text></svg></div>
@@ -264,7 +266,7 @@ button{font:inherit;cursor:pointer}
 <div class="footer-cols">
 <div><img src="logo-solneo-light.png" alt="SolNeo Corporation" width="1200" height="469" style="height:52px;width:auto;display:block"><p style="margin-top:16px;max-width:300px;font-size:14px;line-height:20px;color:#c9c9d3">Sistemas web a medida para la operación diaria de empresas.</p></div>
 <div><h4>Servicios</h4><ul><li><a href="#servicios">Inventario y reposición</a></li><li><a href="#servicios">Logística</a></li><li><a href="#servicios">Automatización de datos</a></li></ul></div>
-<div><h4>Sistemas</h4><ul><li><a href="#sistemas">SysStock</a></li><li><a href="#sistemas">NeoPDF</a></li><li><a href="#moneysys">MoneySys</a></li></ul></div>
+<div><h4>Sistemas</h4><ul><li><a href="#sysstock">SysStock</a></li><li><a href="#sistemas">NeoPDF</a></li><li><a href="#moneysys">MoneySys</a></li></ul></div>
 <div><h4>Empresa</h4><ul><li><a href="#proceso">Cómo trabajamos</a></li><li><a href="#nosotros">Nosotros</a></li></ul></div>
 </div>
 <div class="footer-bottom"><span class="footer-copy">© 2026 SolNeo Corp. Todos los derechos reservados.</span><span class="made">Hecho en Paraguay <svg width="27" height="18" viewBox="0 0 30 20" role="img" aria-label="Bandera de Paraguay" style="border-radius:2px;box-shadow:0 0 0 1px rgba(255,255,255,.2)"><rect width="30" height="20" fill="#ffffff"/><rect width="30" height="6.67" fill="#d52b1e"/><rect y="13.33" width="30" height="6.67" fill="#0038a8"/><circle cx="15" cy="10" r="2.4" fill="none" stroke="#0038a8" stroke-width=".6"/><circle cx="15" cy="10" r="1" fill="#f5c400"/></svg></span></div>
