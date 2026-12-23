@@ -17,7 +17,7 @@
 /* Colores tomados del logo: azul del globo, naranja del sol */
 :root{
 color-scheme:light;
---navy:#06284f;--blue:#0b4f94;--sun:#ff9a1f;--sun-field:#f98b1d;
+--navy:#06284f;--blue:#0b4f94;--sun:#ff9a1f;--proc:#e3effa;--horizon:#0b4f94;
 --bg:#fff;--surface:#fff;--ink:#0a2240;--text:#3a4c62;--line:#cbd6e2;--link:#0b4f94;--hover:#e6eff8;
 --ease:cubic-bezier(.23,1,.32,1);
 --body:"Inter Variable",Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
@@ -25,7 +25,7 @@ color-scheme:light;
 }
 :root[data-theme="dark"]{
 color-scheme:dark;
---sun-field:#e97c12;
+--proc:#0c2a4e;--horizon:#5d8fc4;
 --bg:#071b33;--surface:#0b2545;--ink:#f2f6fb;--text:#b9c8da;--line:#25446a;--link:#8cc3f7;--hover:#12335c;
 }
 *,*::before,*::after{box-sizing:border-box}
@@ -157,11 +157,10 @@ nav a{padding:12px 0}
 @media(max-width:560px){.dl .b{width:100%}.ui{padding:18px}}
 
 /* Proceso */
-.proc{background:var(--sun-field);color:#06284f;padding-block:clamp(72px,9vw,120px)}
-.proc h2,.proc h3{color:#06284f}
+.proc{background:var(--proc);padding-block:clamp(72px,9vw,120px)}
 .proc ol{margin-top:56px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px 0}
 .proc li svg{display:block;width:100%}
-.proc h3{margin-top:22px;font-size:26px;line-height:1.1;padding-right:20px}.proc li p{margin-top:10px;padding-right:28px;font-weight:500}
+.proc h3{margin-top:22px;font-size:26px;line-height:1.1;padding-right:20px}.proc li p{margin-top:10px;padding-right:28px}
 @media(max-width:899px){.proc ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.proc ol{grid-template-columns:minmax(0,1fr);gap:26px}.proc li{display:grid;grid-template-columns:104px minmax(0,1fr);column-gap:18px;align-items:start}.proc li svg{grid-row:1/3}.proc h3{margin-top:6px;font-size:23px;padding:0}.proc li p{margin-top:6px;padding:0}}
 
@@ -265,7 +264,7 @@ nav a:hover,.ic:hover{background:var(--hover)}
 <section id="proceso" class="proc"><div class="w">
 <h2>De la planilla al sistema, en cuatro pasos</h2>
 <p class="lead">Un proceso simple y transparente, con entregas cortas para ver avances desde la primera semana.</p>
-<ol><li><svg viewBox="-160 -260 320 270" aria-hidden="true"><g clip-path="url(#hz)"><g transform="translate(0 118)" fill="#fff"><path d="M0-150 22-108H-22ZM75-130 73-82 35-104ZM-75-130-35-104-73-82ZM130-75 104-35 82-73ZM-130-75-82-73-104-35ZM150 0 108 22V-22ZM-150 0-108-22V22Z"/><circle r="92"/></g></g><path d="M-160 4H160" stroke="#06284f" stroke-width="7"/></svg><h3>1. Entendemos</h3><p>Relevamos cómo trabajás hoy, tus planillas y los puntos que más tiempo te quitan.</p></li><li><svg viewBox="-160 -260 320 270" aria-hidden="true"><g clip-path="url(#hz)"><g transform="translate(0 60)" fill="#fff"><path d="M0-150 22-108H-22ZM75-130 73-82 35-104ZM-75-130-35-104-73-82ZM130-75 104-35 82-73ZM-130-75-82-73-104-35ZM150 0 108 22V-22ZM-150 0-108-22V22Z"/><circle r="92"/></g></g><path d="M-160 4H160" stroke="#06284f" stroke-width="7"/></svg><h3>2. Diseñamos</h3><p>Definimos reglas, datos y pantallas junto a tu equipo antes de escribir código.</p></li><li><svg viewBox="-160 -260 320 270" aria-hidden="true"><g clip-path="url(#hz)"><g transform="translate(0 -5)" fill="#fff"><path d="M0-150 22-108H-22ZM75-130 73-82 35-104ZM-75-130-35-104-73-82ZM130-75 104-35 82-73ZM-130-75-82-73-104-35ZM150 0 108 22V-22ZM-150 0-108-22V22Z"/><circle r="92"/></g></g><path d="M-160 4H160" stroke="#06284f" stroke-width="7"/></svg><h3>3. Construimos</h3><p>Desarrollamos por módulos y validamos cada resultado contra cálculos independientes.</p></li><li><svg viewBox="-160 -260 320 270" aria-hidden="true"><g clip-path="url(#hz)"><g transform="translate(0 -96)" fill="#fff"><path d="M0-150 22-108H-22ZM75-130 73-82 35-104ZM-75-130-35-104-73-82ZM130-75 104-35 82-73ZM-130-75-82-73-104-35ZM150 0 108 22V-22ZM-150 0-108-22V22Z"/><circle r="92"/></g></g><path d="M-160 4H160" stroke="#06284f" stroke-width="7"/></svg><h3>4. Acompañamos</h3><p>Ponemos el sistema en marcha, capacitamos al equipo y lo seguimos mejorando.</p></li></ol>
+<ol><li><svg viewBox="-160 -260 320 270" aria-hidden="true"><g clip-path="url(#hz)"><g transform="translate(0 118)"><path fill="url(#sg)" d="M0-150 22-108H-22ZM75-130 73-82 35-104ZM-75-130-35-104-73-82ZM130-75 104-35 82-73ZM-130-75-82-73-104-35ZM150 0 108 22V-22ZM-150 0-108-22V22Z"/><circle r="92" fill="url(#sg)"/></g></g><path d="M-160 4H160" style="stroke:var(--horizon)" stroke-width="5"/></svg><h3>1. Entendemos</h3><p>Relevamos cómo trabajás hoy, tus planillas y los puntos que más tiempo te quitan.</p></li><li><svg viewBox="-160 -260 320 270" aria-hidden="true"><g clip-path="url(#hz)"><g transform="translate(0 60)"><path fill="url(#sg)" d="M0-150 22-108H-22ZM75-130 73-82 35-104ZM-75-130-35-104-73-82ZM130-75 104-35 82-73ZM-130-75-82-73-104-35ZM150 0 108 22V-22ZM-150 0-108-22V22Z"/><circle r="92" fill="url(#sg)"/></g></g><path d="M-160 4H160" style="stroke:var(--horizon)" stroke-width="5"/></svg><h3>2. Diseñamos</h3><p>Definimos reglas, datos y pantallas junto a tu equipo antes de escribir código.</p></li><li><svg viewBox="-160 -260 320 270" aria-hidden="true"><g clip-path="url(#hz)"><g transform="translate(0 -5)"><path fill="url(#sg)" d="M0-150 22-108H-22ZM75-130 73-82 35-104ZM-75-130-35-104-73-82ZM130-75 104-35 82-73ZM-130-75-82-73-104-35ZM150 0 108 22V-22ZM-150 0-108-22V22Z"/><circle r="92" fill="url(#sg)"/></g></g><path d="M-160 4H160" style="stroke:var(--horizon)" stroke-width="5"/></svg><h3>3. Construimos</h3><p>Desarrollamos por módulos y validamos cada resultado contra cálculos independientes.</p></li><li><svg viewBox="-160 -260 320 270" aria-hidden="true"><g clip-path="url(#hz)"><g transform="translate(0 -96)"><path fill="url(#sg)" d="M0-150 22-108H-22ZM75-130 73-82 35-104ZM-75-130-35-104-73-82ZM130-75 104-35 82-73ZM-130-75-82-73-104-35ZM150 0 108 22V-22ZM-150 0-108-22V22Z"/><circle r="92" fill="url(#sg)"/></g></g><path d="M-160 4H160" style="stroke:var(--horizon)" stroke-width="5"/></svg><h3>4. Acompañamos</h3><p>Ponemos el sistema en marcha, capacitamos al equipo y lo seguimos mejorando.</p></li></ol>
 </div></section>
 
 <section id="nosotros" class="about"><div class="w">
