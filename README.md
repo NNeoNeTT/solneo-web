@@ -8,6 +8,7 @@ Archivos:
 - `index.html`: la página completa.
 - `logo-solneo.png` y `logo-solneo-light.png`: logo para modo claro y oscuro.
 - `sysstock-logo.png`: logo de SysStock.
+- `capturas/`: capturas reales de NeoPDF (PC y celular).
 - `favicon.png`: ícono de la pestaña.
 - `fonts/`: letras Inter y Saira (licencia de Saira en `Saira-OFL.txt`).
 - `.nojekyll`: para que GitHub Pages sirva los archivos tal cual.
